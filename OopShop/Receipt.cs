@@ -4,7 +4,7 @@ public static class Receipt
 {
     public static void Print(Order order)
     {
-        Console.WriteLine("=== SHOP RECEIPT ===");
+        Console.WriteLine("=== MY SHOP ===");
         // TODO: Print each product
         Console.WriteLine($"Total: {order.GetTotal()} RON");
     }
