@@ -13,6 +13,10 @@ public class Order
 
     public int GetTotal()
     {
-        return 0; // TODO: Sum the prices
+        int total = 0;
+        foreach (var p in _products)
+            total += p.Price;
+
+        return total;
     }
 }
