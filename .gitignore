@@ -1,0 +1,14 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Rider and Visual Studio
+.idea/
+.vs/
+*.user
+*.suo
+*.sln.DotSettings.user
+*.csproj.DotSettings.user
+
+# Visual Studio Code
+.vscode/
